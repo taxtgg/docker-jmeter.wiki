@@ -8,5 +8,5 @@ There are several things that need to happen to execute a test:
 * Execute the test
 * Make test results available
 
-More detailed description of needed functionality is here.
+More detailed description of needed functionality is [here](https://github.com/taxtgg/docker-jmeter/wiki/Requirements).
 
