@@ -9,7 +9,10 @@
 ### UC01-02: Get test plan from git
 
 ## Executing the test
-### UC
+### UC02-01: Log JMeter health
+### UC02-02: Monitor JMeter health
+### UC02-03: Monitor test progress
+
 ## Getting results
 ### UC03-01: Download test results
-### UC03-02: 
+
