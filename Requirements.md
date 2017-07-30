@@ -5,7 +5,11 @@
 
 # Use cases
 ## Preparing the test
+### UC01-01: Upload test plan
+### UC01-02: Get test plan from git
 
 ## Executing the test
-
+### UC
 ## Getting results
+### UC03-01: Download test results
+### UC03-02: 
