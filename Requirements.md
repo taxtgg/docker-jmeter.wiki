@@ -6,8 +6,12 @@
 # Use cases
 ## Preparing the test
 ### UC01-01: Upload test plan
-### UC01-02: Get test plan from git
+**Precondition**Test engineer has created a test plan and prepared test data.
 
+### UC01-02: Get test plan from git
+**Precondition**
+*Test engineer has created a test plan and prepared test data.
+*Test plan is checked into git with all artifacts needed to execute test
 ## Executing the test
 ### UC02-01: Log JMeter health
 ### UC02-02: Monitor JMeter health
